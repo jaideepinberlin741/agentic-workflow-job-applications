@@ -1,0 +1,54 @@
+Jaideep Naik
+Berlin, Germany |jaideepnk022@gmail.com |017677322153 |linkedin.com/in/jaideep-naik-120291
+Career Objective
+Results-driven QA Lead and Test Automation expert with a strong passion for delivering high-quality software and
+enhancing performance across the software development life-cycle. ISTQB certified with proven experience in
+defining test strategies, building robust automation frameworks, and mentoring teams toward operational
+excellence. Adept at working in fast-paced, Agile environments and collaborating with cross-functional teams to
+ensure seamless integration of QA processes. Skilled in a wide range of automation tools, scripting languages, and
+CI/CD pipelines. A proactive leader and excellent team player, committed to driving quality benchmarks,
+exceeding KPIs, and contributing to the overall success of the product.
+Professional Experience
+Senior Software Engineer –Vestiaire Collective GMBH Berlin, Germany 07/2023 – Present
+•Working as an automation lead/test architect. Responsible for test strategies, planning, OKRs, and delivery
+•Developed framework from scratch, mentored manual QAs into automation
+•Built regression and smoke test suites, prioritized tests, reduced flakiness, and improved CI performance
+SDET II –Delivery Hero SE Berlin, Germany 08/2022 – 06/2023
+•Automated Smoke and E2E Regression tests
+•Built testing framework with CI pipeline using GitHub Actions and Drone CI
+•Handled frontend/backend testing using Cypress and Typescript
+•Engaged in functional testing, bug reporting, and test planning
+Automation Test Engineer II –Honest Food Technologies Goa, India 01/2021 – 07/2022
+•Enhanced framework, reduced flaky tests, and optimized performance
+•Implemented CI/CD pipeline with GitHub Actions
+•Involved in performance and visual testing
+•Worked as Product Manager from requirement to delivery for an internal project
+Technical Lead –HCL Technologies Pune, India 12/2018 – 01/2021
+•Developed Selenium-based front-end tests
+•Built REST Assured API test suite
+•Managed QA processes, defect triage, and release deliverables
+•Led offshore QA team and served as stakeholder engagement lead
+Senior QA Analyst –BNY Mellon Technologies Pune, India 10/2016 – 12/2018
+•Led project from hiring to product delivery
+•Established QA processes, mentored team, and handled automation
+•Reduced regression testing time from 1 week to 6 hours using Selenium
+•Contributed to estimations, test strategies, and sprint planning
+Associate Consultant –Capgemini India Pune, India 02/2013 – 10/2016
+•Conducted UI and DB manual testing
+•Involved in requirements analysis, and test execution
+•Received double promotion in 2015 for outstanding performance
+Technical Skills
+Languages: JavaScript, Typescript, Java, SQL
+Automation: Cypress, Playwright, Selenium WebDriver, BDD, Jasmine, Mocha, Cucumber, Postman, API Testing
+Project Management: OKR Tracking, Delivery Management, Stakeholder Communication, Knowledge Sharing
+Tools: Git, JIRA, Zephyr, TestRail, Confluence, DataDog, Tableau, Snowflake, CI/CD, Jenkins, GCP, MongoDB
+Practices: Agile, Scrum, E2E Testing, User Story Grooming, QA Documentation, Manual Testing, Functional
+Testing, Automated Testing, Performance Testing, Test Design, Test Planning
+Key Strengths
+Leadership – Mentored a team of 10 QAs, leading to 25% increase in QA efficiency
+Quality Focus – Passionate about ensuring product quality, performance, and consistently exceeding KPIs
+Education
+University of Pune, India , Master’s Degree in Computer Applications 08/2011 – 07/2014
+Languages
+English – Proficient
+German – Elementary

@@ -1,0 +1,23 @@
+About the Client
+Our client is a key player in the e-commerce sector, running more than ten of their own online shops. Their QA team ensures quality, stability, and performance across the platforms, making sure every release meets the highest standards for thousands of end users.
+
+What We Do
+We work at the heart of the product lifecycle, testing, validating, and guaranteeing that every feature delivered to customers is reliable and seamless. By combining manual and automated testing, we safeguard the shopping experience and ensure excellence across multiple platforms.
+
+We are looking for a QA Engineer to join our team!
+
+As part of our growing engineering department, you’ll play a key role in ensuring the quality and reliability of our technology solutions. You’ll work closely with agile teams, contribute to shaping our testing strategy, and bring your expertise in modern frameworks and tools to help us deliver outstanding results to our clients.
+Requirements
+At least 5 years of Software Testing experience in agile team
+Strong programming skills in JavaScript and TypeScript
+A minimum of 1 year of production experience with Playwright (2+ years preferred)
+Working knowledge of Docker and Kubernetes
+Solid understanding of common SQL or NoSQL databases (MongoDB, Cassandra, MySQL/MariaDB, PostgreSQL)
+Fluency in English (spoken and written)
+Nice to have
+German language proficiency
+Domain knowledge in (e)commerce such as shop platforms, booking systems, payment, logistics, CRM, PIM
+Experience with load and stress testing tools (e.g., Gatling, k6, etc.)
+Programming skills in Java
+Remote details
+Our team works at the office 3 days / week. For this position, it is mandatory for the candidate to be based in Berlin.
